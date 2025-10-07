@@ -1,5 +1,5 @@
 # Course-Evaluation
-# student Grades Summary Tool
+# Student Grades Summary Tool
 
 ![Python](https://img.shields.io/badge/Python-3.6+-blue) ![pandas](https://img.shields.io/badge/pandas-required-brightgreen)
 
